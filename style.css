@@ -16,7 +16,7 @@
 }
 
 body {
-  background: linear-gradient(#1e40af 25%, #3b82f6 70%);
+  background: linear-gradient(#1e40af 50%, #2650da 70%);
   color: #1f2024;
   min-height: 100vh;
   display: flex;
